@@ -1,0 +1,73 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+.main{
+    padding: 19px 40px;
+    width: 100%;
+    background-color:rgb(4, 190, 174) ;
+    display: flex;
+    justify-content: right;
+    /* align-items: center; */
+    justify-content: space-between;
+}
+.main ul{
+    display: flex;
+    gap: 35px;
+    font-size: 20px;
+    list-style: none;
+    padding-right: 30px;
+    text-transform: uppercase;
+    justify-content: space-between;
+}
+.main ul li a:hover{
+    color: rgb(255, 42, 0);
+    /* background-color: rgb(4, 37, 66); */
+}
+
+.main ul a li:last-child{
+    color: cornsilk;
+}
+.main ul a li:nth-child(5):hover{
+color: cornsilk;
+
+text-decoration: none;
+}
+.main ul a li:nth-child(4):hover{
+color: cornsilk;
+/* background-color: brown; */
+
+text-decoration: underline;
+text-decoration: none;
+}
+.main2 ul{
+font-weight: 80px;
+}
+
+.main ul li a{
+    text-decoration: none;
+}
+
+.ul li{
+    position: relative;
+    
+}
+.main2 .submenu {
+    flex-direction: column;
+    display: none;
+    position: absolute;
+    background-color: white;
+    
+    
+}
+.main2 ul li:hover .submenu{
+    color: brown;
+    display: block;
+    
+}
+.main2 ul li{
+    padding-top: 10px;
+    gap: 10px;
+}
